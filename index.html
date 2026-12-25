@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Code Review – Software Consulting</title>
+  <meta name="description" content="The Code Review is Dan Raviv's software consultancy, specializing in reviewing numerical, security-critical and real-time code.">
+  <link rel="canonical" href="https://thecode.review/">
+  <style>
+    :root {
+      color-scheme: dark;
+      --text: #d7dde6;
+      --muted: #8b95a5;
+      --background: #0c0f14;
+      --accent: #f2b13d;
+      --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--background);
+      font: 1.0625rem/1.6 var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.5rem; }
+    main { padding-top: 4rem; }
+    h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; }
+    h1 span { font-family: var(--mono); }
+    h2 { margin: 3rem 0 1rem; font-size: 1.25rem; }
+    h3 { margin: 1.5rem 0 0.25rem; font-size: 1.0625rem; }
+    h3 + ul { margin-top: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+    li + li { margin-top: 0.5rem; }
+    .lead { font-size: 1.25rem; line-height: 1.5; }
+    footer { margin-top: 4rem; padding-bottom: 2rem; color: var(--muted); font-size: 0.875rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>The <span>Code</span> Review 🧐</h1>
+    <p class="lead">Software consulting and contracting, specializing in reviewing numerical, security-critical and real-time code.</p>
+
+    <h2>About</h2>
+    <p>I'm Dan Raviv, a software engineer with more than 20 years of experience. As co-founder of Sound Radix, I've performed thousands of code reviews and helped bring <a href="https://www.soundradix.com/products/auto-align-post/">Auto-Align Post</a>, which automatically time-aligns on-set microphones, from proof of concept to an award-winning product.</p>
+    <ul>
+      <li><a href="https://www.oscars.org/sci-tech/ceremonies/2025">Academy Scientific and Technical Award</a>, named recipient, 2025</li>
+      <li><a href="https://www.televisionacademy.com/features/news/awards-news/engineering-201008">Engineering Emmy Award</a>, 2020</li>
+    </ul>
+
+    <h2>Selected open work</h2>
+    <h3>Security</h3>
+    <ul>
+      <li><a href="https://danra.github.io/chopi/">Chopi</a>: a macOS filesystem, network and git access sandbox for AI agents.</li>
+      <li><a href="https://support.apple.com/127115">CVE-2026-28961</a>: a macOS vulnerability that could expose sensitive user information on a locked device to an attacker with physical access, fixed by Apple in macOS Tahoe 26.5.</li>
+    </ul>
+    <h3>AI</h3>
+    <ul>
+      <li><a href="https://github.com/HIPS/autograd/pull/717">xarray support</a> and <a href="https://github.com/HIPS/autograd/pulls?q=author%3Adanra+is%3Amerged">gradient fixes</a> in Autograd.</li>
+      <li>A <a href="https://github.com/TransformerLensOrg/TransformerLens/pull/1398">direct path patching section</a> in TransformerLens's Exploratory Analysis Demo.</li>
+      <li>A <a href="https://github.com/danra/toy_models">real-time training visualizer</a> for Anthropic's Toy Models of Superposition.</li>
+    </ul>
+    <h3>C++</h3>
+    <ul>
+      <li>C++20 standard library additions through ISO C++ committee papers <a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0769r2.pdf">P0769</a> and <a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1243r4.pdf">P1243</a>.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:hello@thecode.review">hello@thecode.review</a>, or find me on <a href="https://github.com/danra">GitHub</a>.</p>
+  </main>
+  <footer>&copy; 2026 The Code Review LLC</footer>
+</body>
+</html>
